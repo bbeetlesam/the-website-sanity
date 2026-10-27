@@ -40,6 +40,28 @@ const blogType = defineType({
       validation: (rule) => rule.required(),
     }),
 
+    // The category of the Blog
+    defineField({
+      name: 'category',
+      title: 'Category',
+      type: 'string',
+      options: {
+        list: [
+          { title: 'Music - Songs, Albums, etc.', value: 'music' },
+          { title: 'Tech - Programming, Dev, etc.', value: 'tech' },
+          { title: 'Art - Visuals, Paintings, etc.', value: 'art' },
+          {
+            title: 'Thought - Contemplations, Opinions, etc.',
+            value: 'thought',
+          },
+          { title: 'Miscellaneous - Unsure on the category?', value: 'misc' },
+        ],
+        layout: 'radio',
+      },
+      initialValue: 'misc',
+      validation: (rule) => rule.required(),
+    }),
+
     // The excerpt (short sentence) of the Blog
     defineField({
       name: 'excerpt',
