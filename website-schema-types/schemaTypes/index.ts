@@ -12,6 +12,11 @@ import staticFontType from './objects/fonts/staticFontType';
 import iconAssetType from './filetype/iconAssetType';
 import variableFontType from './objects/fonts/variableFontType';
 
+/**
+ * List of all Sanity content schema types.
+ *
+ * Each type is imported from its respective file and added to this array.
+ */
 export const schemaTypes = [
   // Documents
   deskType,

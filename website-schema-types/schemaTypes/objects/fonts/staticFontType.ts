@@ -1,7 +1,7 @@
 import { defineField, defineType } from 'sanity';
 
 const staticFontType = defineType({
-  name: 'font',
+  name: 'font', // WIP: rename to 'static-font'
   title: 'Font',
   type: 'object',
 
