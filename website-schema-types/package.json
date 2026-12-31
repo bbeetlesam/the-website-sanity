@@ -34,7 +34,7 @@
   ],
   "types": "./schemaTypes/index.ts",
   "peerDependencies": {
-    "sanity": "^6.20.0"
+    "sanity": "^6.20.0 || ^7.0.0"
   },
   "publishConfig": {
     "access": "public"

@@ -10,7 +10,7 @@ Install the package in a Sanity project:
 pnpm add @bbeetlesam/website-sanity-schema
 ```
 
-The package declares `sanity` as a peer dependency. Install a compatible Sanity version in the consuming project as well.
+The package declares `sanity` as a peer dependency and supports Sanity Studio v6 (6.20.0 or later) and v7. Install a compatible Sanity version in the consuming project as well.
 
 ## Usage
 
